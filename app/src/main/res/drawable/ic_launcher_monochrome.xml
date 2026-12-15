@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rise app icon monochrome (themed icons): a sun rising over the horizon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sun rays -->
+    <path
+        android:pathData="M54,40 L54,34 M44.1,45.9 L39.6,41.4 M63.9,45.9 L68.4,41.4 M34.3,56.5 L28.4,55.5 M73.7,56.5 L79.6,55.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <!-- Rising sun -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,61 A16,16 0 0,1 70,61 Z" />
+    <!-- Horizon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,64 H76 A2,2 0 0,1 76,68 H32 A2,2 0 0,1 32,64 Z" />
+</vector>

@@ -1,0 +1,41 @@
+package com.bunleng.risk.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Mode
+val LightPrimary = Color(0xFFFF5B1F)
+val LightPrimaryContainer = Color(0xFFFFE1D2)
+val LightAccent = Color(0xFFD4F26A)
+val LightHoliday = Color(0xFFE6DEFF)
+val LightSurface = Color(0xFFFBF8F3)
+val LightSurfaceContainer = Color(0xFFF3EEE6)
+val LightSurfaceHigh = Color(0xFFEAE4D9)
+val LightSurfaceInverse = Color(0xFF17150F)
+val LightOnSurface = Color(0xFF17150F)
+val LightOnSurfaceVariant = Color(0xFF6B655A)
+val LightOutline = Color(0xFFDCD5C8)
+val LightSuccess = Color(0xFF1E8E4E)
+val LightDanger = Color(0xFFC62828)
+val LightSpotlight = Color(0xFF17150F)
+val LightOnSpotlight = Color(0xFFFBF8F3)
+val LightTrackOn = Color(0xFF17150F)
+val LightThumbOn = Color(0xFFD4F26A)
+
+// Dark Mode
+val DarkPrimary = Color(0xFFFF7440)
+val DarkPrimaryContainer = Color(0xFF4A1D08)
+val DarkAccent = Color(0xFFD4F26A)
+val DarkHoliday = Color(0xFF3A3166)
+val DarkSurface = Color(0xFF14120E)
+val DarkSurfaceContainer = Color(0xFF1E1B16)
+val DarkSurfaceHigh = Color(0xFF29251F)
+val DarkSurfaceInverse = Color(0xFFF3EEE6)
+val DarkOnSurface = Color(0xFFF3EEE6)
+val DarkOnSurfaceVariant = Color(0xFFB3AC9F)
+val DarkOutline = Color(0xFF3A352D)
+val DarkSuccess = Color(0xFF5BD08A)
+val DarkDanger = Color(0xFFFF8A80)
+val DarkSpotlight = Color(0xFF302B23)
+val DarkOnSpotlight = Color(0xFFF3EEE6)
+val DarkTrackOn = Color(0xFFD4F26A)
+val DarkThumbOn = Color(0xFF17150F)
